@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-10T02:23:05.621Z",
+  "updatedAt": "2026-12-10T02:24:05.644Z",
   "categories": [
     {
       "id": "category-e144d503-1ef9-42f4-aaf3-80ae27bb56ca",
@@ -76,7 +76,7 @@
       "id": "category-b0f01eb9-7952-42a8-8521-699a1587bdf2",
       "name": "出口管制",
       "parentId": "category-e144d503-1ef9-42f4-aaf3-80ae27bb56ca",
-      "order": 7,
+      "order": 8,
       "marked": false,
       "collapsed": false,
       "createdAt": "2026-10-13T08:33:08.508Z",
@@ -96,7 +96,7 @@
       "id": "category-971c6009-5613-4232-a877-4873af1fb774",
       "name": "AEO",
       "parentId": "category-e144d503-1ef9-42f4-aaf3-80ae27bb56ca",
-      "order": 8,
+      "order": 7,
       "marked": false,
       "collapsed": false,
       "createdAt": "2026-10-13T08:33:08.508Z",
